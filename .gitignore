@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+
+# Local tasks, exports and build artifacts
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+*.app/
+*.zip
+*.dmg
+*.log
+*.png
+!mac/Logo.png
+.env
+.env.*
