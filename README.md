@@ -2,6 +2,8 @@
 
 用甘特图安排项目进度，在列表和看板中跟踪任务。所有数据保存在 Mac 本机。应用使用系统 WebKit，离线运行，无需安装 Node 或启动服务。
 
+![时间管理大师深色模式下的甘特图，按阶段展示任务排期、完成进度和里程碑](docs/gantt-dark.png)
+
 ## 下载安装
 
 在 [GitHub Releases](https://github.com/CircleNotes/TimeMaster/releases/latest) 下载 `TimeMaster-macOS-arm64.zip`，解压后将「时间管理大师」拖入「应用程序」。需要 Apple 芯片和 macOS 14 或更高版本。应用使用本机临时签名，尚未经过 Apple 公证，首次打开时 macOS 可能提示无法验证开发者。
